@@ -705,25 +705,16 @@
       }
     ],
     "startTitle": "Not sure which course fits?",
-    "startBody": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you."
+    "startBody": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you.",
+    "compare": {
+      "title": "Spoken or Complete, side by side",
+      "course": "Course",
+      "duration": "Duration",
+      "included": "Included",
+      "notIncluded": "Not included"
+    }
   },
   "courseExtras": {
-    "stepsTitle": "How to get started",
-    "steps": [
-      {
-        "title": "Check your level",
-        "description": "Take the free Cambridge English test and send us your mark, or just tell us about your English."
-      },
-      {
-        "title": "We suggest a plan",
-        "description": "We recommend the course and stage that fit your goal and your current level."
-      },
-      {
-        "title": "Start weekly classes",
-        "description": "You meet your teacher every week and build your English step by step."
-      }
-    ],
-    "faqTitle": "Common questions",
     "goodFit": "Good fit if",
     "goodFor": [
       "you are building confidence with everyday English.",

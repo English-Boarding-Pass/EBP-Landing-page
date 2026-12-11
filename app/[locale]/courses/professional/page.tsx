@@ -7,16 +7,12 @@ import { breadcrumbData } from "@/lib/structured-data";
 import { Container } from "@/components/ui/container";
 import { PageHero } from "@/components/sections/page-hero";
 import { ContactButton } from "@/components/contact/contact-dialog";
-import {
-  CourseFaq,
-  GetStarted,
-  RelatedLinks,
-} from "@/components/sections/course-extras";
+import { RelatedLinks } from "@/components/sections/course-extras";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
 type Course = { name: string; duration: string; description: string };
 type Detail = { skills: number[]; choose: string };
-type Skill = { name: string };
+type Skill = { name: string; description: string };
 
 export async function generateMetadata({
   params,
@@ -131,8 +127,79 @@ export default async function ProfessionalPage({
         </Container>
       </section>
 
-      <GetStarted />
-      <CourseFaq />
+      <section className="bg-ivory py-14 sm:py-20">
+        <Container>
+          <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
+            {t("compare.title")}
+          </h2>
+          <div className="mt-8 overflow-x-auto rounded-card border border-navy/10 bg-paper">
+            <table className="w-full min-w-[32rem] text-left text-sm">
+              <thead>
+                <tr className="border-b border-navy/10 text-xs tracking-wide text-slate uppercase">
+                  <th scope="col" className="px-5 py-3 font-medium">
+                    {t("compare.course")}
+                  </th>
+                  {courses.map((course) => (
+                    <th
+                      key={course.name}
+                      scope="col"
+                      className="px-5 py-3 font-medium"
+                    >
+                      {course.name}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-navy/10">
+                  <th scope="row" className="px-5 py-3 font-medium text-navy">
+                    {t("compare.duration")}
+                  </th>
+                  {courses.map((course) => (
+                    <td
+                      key={course.name}
+                      className="px-5 py-3 font-semibold text-navy"
+                    >
+                      {course.duration}
+                    </td>
+                  ))}
+                </tr>
+                {skills.map((skill, index) => (
+                  <tr
+                    key={skill.name}
+                    className="border-b border-navy/10 last:border-0"
+                  >
+                    <th scope="row" className="px-5 py-3 font-medium text-navy">
+                      {skill.name}
+                    </th>
+                    {details.map((detail, i) => {
+                      const included = detail.skills.includes(index);
+                      return (
+                        <td
+                          key={courses[i].name}
+                          className={
+                            included
+                              ? "px-5 py-3 text-navy"
+                              : "px-5 py-3 text-slate/60"
+                          }
+                        >
+                          <span aria-hidden>{included ? "✓" : "×"}</span>
+                          <span className="sr-only">
+                            {included
+                              ? t("compare.included")
+                              : t("compare.notIncluded")}
+                          </span>
+                        </td>
+                      );
+                    })}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </Container>
+      </section>
+
       <RelatedLinks items={["certification", "corporates"]} />
 
       <section className="bg-paper py-14 sm:py-20">

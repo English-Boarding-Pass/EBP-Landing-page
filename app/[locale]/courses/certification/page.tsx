@@ -8,11 +8,7 @@ import { breadcrumbData } from "@/lib/structured-data";
 import { Container } from "@/components/ui/container";
 import { PageHero } from "@/components/sections/page-hero";
 import { ContactButton } from "@/components/contact/contact-dialog";
-import {
-  CourseFaq,
-  GetStarted,
-  RelatedLinks,
-} from "@/components/sections/course-extras";
+import { RelatedLinks } from "@/components/sections/course-extras";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
 type Stage = { code: string; name: string; description: string };
@@ -59,6 +55,9 @@ export default async function CertificationPage({
   const tIndividuals = await getTranslations("howItWorks.individuals");
   const tExtras = await getTranslations("courseExtras");
   const goodFor = tExtras.raw("goodFor") as string[];
+  const tTable = await getTranslations("science.cefr.table");
+  const ieltsLabel = (tTable.raw("columns") as string[])[2];
+  const tableRows = tTable.raw("rows") as string[][];
   const stages = tCourses.raw("certification.stages") as Stage[];
   const skills = tSkills.raw("items") as Skill[];
 
@@ -112,6 +111,10 @@ export default async function CertificationPage({
                 </h3>
                 <p className="mt-2 text-sm leading-relaxed text-slate">
                   {stage.description}
+                </p>
+                <p className="mt-4 text-xs text-slate">
+                  <span className="font-semibold text-navy">{ieltsLabel}:</span>{" "}
+                  {tableRows.find(([level]) => level === stage.code)?.[2]}
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-slate">
                   <span className="font-semibold text-navy">
@@ -173,8 +176,6 @@ export default async function CertificationPage({
         </Container>
       </section>
 
-      <GetStarted />
-      <CourseFaq />
       <RelatedLinks items={["professional", "corporates"]} />
 
       <section className="bg-paper py-14 sm:py-20">
