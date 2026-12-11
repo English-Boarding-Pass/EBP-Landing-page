@@ -3,10 +3,8 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
-import { Link } from "@/i18n/navigation";
 import { OpenNewWindow } from "iconoir-react";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
-import { ContactButton } from "@/components/contact/contact-dialog";
 
 type Point = { title: string; description: string };
 
@@ -66,39 +64,28 @@ export function HowItWorks() {
 
         <div className="mt-12 grid grid-cols-[minmax(0,1fr)] gap-6 lg:grid-cols-2">
           <Pillar
-            label={t("students.label")}
-            title={t("students.title")}
-            points={t.raw("students.points") as Point[]}
+            label={t("individuals.label")}
+            title={t("individuals.title")}
+            points={t.raw("individuals.points") as Point[]}
             action={
               <>
                 <div className="flex flex-wrap gap-3">
-                  <ContactButton
-                    source="students_card"
-                    direct
-                    variant="primary"
-                    size="md"
-                  >
-                    {t("students.cta")}
-                  </ContactButton>
+                  <Button href="/individuals" variant="primary" size="md">
+                    {t("individuals.cta")}
+                  </Button>
                   <TestEnglishButton
-                    source="students_card"
+                    source="individuals_card"
                     variant="secondary"
                     size="md"
-                    aria-label={`${t("students.testCta")} (${t("students.opensNewTab")})`}
+                    aria-label={`${t("individuals.testCta")} (${t("individuals.opensNewTab")})`}
                   >
-                    {t("students.testCta")}
+                    {t("individuals.testCta")}
                     <OpenNewWindow className="size-4" aria-hidden />
                   </TestEnglishButton>
                 </div>
                 <p className="mt-3 max-w-md text-xs leading-relaxed text-slate">
-                  {t("students.testNote")}
+                  {t("individuals.testNote")}
                 </p>
-                <Link
-                  href="/individuals"
-                  className="mt-4 inline-flex min-h-11 items-center text-sm font-medium text-sky-ink underline underline-offset-4 hover:text-navy"
-                >
-                  {t("students.coursesCta")}
-                </Link>
               </>
             }
           />

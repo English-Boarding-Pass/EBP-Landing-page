@@ -4,14 +4,19 @@ import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ContactButton } from "@/components/contact/contact-dialog";
 
+// Cambridge's own page on the four qualifications.
+const CAMBRIDGE_QUALIFICATIONS_URL =
+  "https://www.cambridgeenglish.org/exams-and-tests/qualifications/";
+
 type Stage = { code: string; name: string; description: string };
 type ProCourse = { name: string; duration: string; description: string };
 
-/** The two kinds of course students can choose: Cambridge certification and Professional English. */
+/** The two kinds of course individuals can choose: Cambridge certification and Professional English. */
 export function Courses() {
   const t = useTranslations("courses");
   const stages = t.raw("certification.stages") as Stage[];
   const proCourses = t.raw("professional.courses") as ProCourse[];
+  const tNewTab = useTranslations("howItWorks.individuals");
 
   return (
     <section id="courses" className="bg-paper pt-14 pb-6 sm:pt-24 sm:pb-8">
@@ -70,6 +75,17 @@ export function Courses() {
 
             <p className="mt-5 text-xs leading-relaxed text-slate">
               {t("certification.note")}
+            </p>
+            <p className="mt-2 text-sm font-medium">
+              <a
+                href={CAMBRIDGE_QUALIFICATIONS_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-sky-ink underline underline-offset-4 hover:text-navy"
+              >
+                {t("certification.moreInfo")}
+                <span className="sr-only"> ({tNewTab("opensNewTab")})</span>
+              </a>
             </p>
             <div className="mt-6">
               <ContactButton

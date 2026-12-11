@@ -67,7 +67,7 @@ export function enquiryNotificationEmail(enquiry: EnquiryNotification) {
   const [firstName] = enquiry.name.split(/\s+/);
   const eyebrow = corporate ? "New corporate enquiry" : "New enquiry";
   const heading = corporate && enquiry.company ? enquiry.company : enquiry.name;
-  const subheading = corporate ? `From ${enquiry.name}` : "Individual student";
+  const subheading = corporate ? `From ${enquiry.name}` : "Individual";
   const subject = corporate
     ? `New corporate enquiry: ${enquiry.company}`
     : `New enquiry: ${enquiry.name}`;

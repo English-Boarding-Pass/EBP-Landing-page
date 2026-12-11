@@ -27,7 +27,7 @@ export function GET() {
 
   const body = `# English Boarding Pass
 
-> English that takes you places. English Boarding Pass teaches English in Sri Lanka, with experienced Sri Lankan teachers who explain in Sinhala or Tamil. It serves individual students and builds tailored English courses for companies.
+> English that takes you places. English Boarding Pass teaches English in Sri Lanka, with experienced Sri Lankan teachers who explain in Sinhala or Tamil. It serves individuals and builds tailored English courses for companies.
 
 ## Key facts
 
@@ -35,7 +35,7 @@ export function GET() {
 - Languages of the site and of teaching support: English, Sinhala, Tamil
 - Audiences: individual learners, and companies that want English training for their teams
 - Classes can be arranged online or in person
-- Fees are agreed directly with each student or company
+- Fees are agreed directly with each individual or company
 - Learners can try a free Cambridge English test of 25 questions and send their mark when they get in touch
 - Contact: ${CONTACT_EMAIL}
 

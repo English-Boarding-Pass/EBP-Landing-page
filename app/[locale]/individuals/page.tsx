@@ -26,7 +26,7 @@ export async function generateMetadata({
   });
 }
 
-// The page for students learning on their own: the two kinds of course, and a
+// The page for individuals learning on their own: the two kinds of course, and a
 // way in for people who are not sure where to start.
 export default async function IndividualsPage({
   params,
@@ -37,7 +37,7 @@ export default async function IndividualsPage({
   setRequestLocale(locale);
   const t = await getTranslations("individuals");
   const tNav = await getTranslations("nav");
-  const tStudents = await getTranslations("howItWorks.students");
+  const tStudents = await getTranslations("howItWorks.individuals");
 
   return (
     <main id="main-content">
@@ -63,6 +63,37 @@ export default async function IndividualsPage({
       </PageHero>
 
       <Courses />
+
+      <section className="bg-paper pt-14 sm:pt-20">
+        <Container>
+          <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
+            {t("what.title")}
+          </h2>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {(
+              t.raw("what.items") as { title: string; description: string }[]
+            ).map((item, i) => (
+              <li
+                key={item.title}
+                className="rounded-card border border-navy/10 bg-ivory p-6"
+              >
+                <span
+                  aria-hidden
+                  className="font-board text-sm font-semibold text-red"
+                >
+                  0{i + 1}
+                </span>
+                <h3 className="mt-2 font-display text-lg font-bold text-navy">
+                  {item.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-slate">
+                  {item.description}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </Container>
+      </section>
 
       <section className="bg-paper py-14 sm:py-20">
         <Container>
