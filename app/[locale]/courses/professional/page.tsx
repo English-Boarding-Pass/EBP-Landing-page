@@ -7,6 +7,11 @@ import { breadcrumbData } from "@/lib/structured-data";
 import { Container } from "@/components/ui/container";
 import { PageHero } from "@/components/sections/page-hero";
 import { ContactButton } from "@/components/contact/contact-dialog";
+import {
+  CourseFaq,
+  GetStarted,
+  RelatedLinks,
+} from "@/components/sections/course-extras";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
 type Course = { name: string; duration: string; description: string };
@@ -126,7 +131,11 @@ export default async function ProfessionalPage({
         </Container>
       </section>
 
-      <section className="bg-paper pb-14 sm:pb-20">
+      <GetStarted />
+      <CourseFaq />
+      <RelatedLinks items={["certification", "corporates"]} />
+
+      <section className="bg-paper py-14 sm:py-20">
         <Container>
           <div className="rounded-card border border-navy/10 bg-ivory p-7 sm:p-9">
             <h2 className="font-display text-2xl font-extrabold text-navy">

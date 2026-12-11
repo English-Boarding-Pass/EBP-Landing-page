@@ -706,5 +706,47 @@
     ],
     "startTitle": "Not sure which course fits?",
     "startBody": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you."
+  },
+  "courseExtras": {
+    "stepsTitle": "How to get started",
+    "steps": [
+      {
+        "title": "Check your level",
+        "description": "Take the free Cambridge English test and send us your mark, or just tell us about your English."
+      },
+      {
+        "title": "We suggest a plan",
+        "description": "We recommend the course and stage that fit your goal and your current level."
+      },
+      {
+        "title": "Start weekly classes",
+        "description": "You meet your teacher every week and build your English step by step."
+      }
+    ],
+    "faqTitle": "Common questions",
+    "goodFit": "Good fit if",
+    "goodFor": [
+      "you are building confidence with everyday English.",
+      "you want to handle work, study and travel in English.",
+      "you want to use English well for work or university.",
+      "you want to use English with confidence in demanding settings."
+    ],
+    "related": {
+      "professional": {
+        "title": "Need English for your job?",
+        "body": "See Professional English, spoken only or complete.",
+        "cta": "See Professional English"
+      },
+      "certification": {
+        "title": "Want a recognised certificate?",
+        "body": "See the Cambridge certification course.",
+        "cta": "See the certification course"
+      },
+      "corporates": {
+        "title": "Learning with your team?",
+        "body": "We build tailored courses for companies.",
+        "cta": "For corporates"
+      }
+    }
   }
 }

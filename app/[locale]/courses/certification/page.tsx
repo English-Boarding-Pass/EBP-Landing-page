@@ -8,6 +8,11 @@ import { breadcrumbData } from "@/lib/structured-data";
 import { Container } from "@/components/ui/container";
 import { PageHero } from "@/components/sections/page-hero";
 import { ContactButton } from "@/components/contact/contact-dialog";
+import {
+  CourseFaq,
+  GetStarted,
+  RelatedLinks,
+} from "@/components/sections/course-extras";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
 type Stage = { code: string; name: string; description: string };
@@ -52,6 +57,8 @@ export default async function CertificationPage({
   const tNav = await getTranslations("nav");
   const tSkills = await getTranslations("science.skills");
   const tIndividuals = await getTranslations("howItWorks.individuals");
+  const tExtras = await getTranslations("courseExtras");
+  const goodFor = tExtras.raw("goodFor") as string[];
   const stages = tCourses.raw("certification.stages") as Stage[];
   const skills = tSkills.raw("items") as Skill[];
 
@@ -106,6 +113,12 @@ export default async function CertificationPage({
                 <p className="mt-2 text-sm leading-relaxed text-slate">
                   {stage.description}
                 </p>
+                <p className="mt-3 text-sm leading-relaxed text-slate">
+                  <span className="font-semibold text-navy">
+                    {tExtras("goodFit")}
+                  </span>{" "}
+                  {goodFor[i]}
+                </p>
               </li>
             ))}
           </ol>
@@ -159,6 +172,10 @@ export default async function CertificationPage({
           </div>
         </Container>
       </section>
+
+      <GetStarted />
+      <CourseFaq />
+      <RelatedLinks items={["professional", "corporates"]} />
 
       <section className="bg-paper py-14 sm:py-20">
         <Container>
