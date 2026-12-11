@@ -86,7 +86,7 @@ export function SiteFooter() {
               {tNav("howItWorks")}
             </a>
             <Link href="/individuals" className={linkClasses}>
-              {tNav("individuals")}
+              {tNav("courses")}
             </Link>
             <Link href="/corporates" className={linkClasses}>
               {tNav("corporates")}
