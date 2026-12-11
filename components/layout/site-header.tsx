@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react";
 import { clsx } from "clsx";
 import { useLocale, useTranslations } from "next-intl";
-import { Menu, Xmark } from "iconoir-react";
+import { Menu, NavArrowDown, Xmark } from "iconoir-react";
 import { Logo } from "@/components/brand/logo";
 import { ContactButton } from "@/components/contact/contact-dialog";
 import { LanguageSwitch } from "@/components/layout/language-switch";
@@ -12,7 +12,14 @@ import { Link } from "@/i18n/navigation";
 // `page` items are their own routes; `section` items are anchors on the home page.
 const navItems = [
   { key: "howItWorks", section: "how-it-works" },
-  { key: "individuals", page: "/individuals" },
+  {
+    key: "courses",
+    page: "/individuals",
+    children: [
+      { key: "certification", page: "/courses/certification" },
+      { key: "professional", page: "/courses/professional" },
+    ],
+  },
   { key: "corporates", page: "/corporates" },
   { key: "science", page: "/science" },
   { key: "teachers", section: "teachers" },
@@ -52,9 +59,60 @@ export function SiteHeader() {
   const mobileLink =
     "rounded-lg px-3 py-2.5 font-body text-base font-medium text-white/85 hover:bg-white/5 hover:text-white";
 
-  function renderLinks(className: string, onClick?: () => void) {
-    return navItems.map((item) =>
-      "page" in item ? (
+  function renderLinks(
+    className: string,
+    onClick?: () => void,
+    mobile?: boolean,
+  ) {
+    return navItems.map((item) => {
+      if ("children" in item) {
+        const parent = (
+          <Link href={item.page} onClick={onClick} className={className}>
+            {t(item.key)}
+            {mobile ? null : (
+              <NavArrowDown className="ml-1 size-3.5" aria-hidden />
+            )}
+          </Link>
+        );
+        // Phones: the two courses sit under "Courses" in the open menu.
+        if (mobile) {
+          return (
+            <div key={item.key} className="flex flex-col gap-1">
+              {parent}
+              {item.children.map((child) => (
+                <Link
+                  key={child.key}
+                  href={child.page}
+                  onClick={onClick}
+                  className={clsx(className, "ml-4 text-white/70")}
+                >
+                  {t(child.key)}
+                </Link>
+              ))}
+            </div>
+          );
+        }
+        // Desktop: the two courses open under the link on hover or keyboard focus.
+        return (
+          <div key={item.key} className="group relative">
+            {parent}
+            <div className="invisible absolute top-full left-1/2 z-10 -translate-x-1/2 pt-3 opacity-0 transition-opacity duration-150 group-focus-within:visible group-focus-within:opacity-100 group-hover:visible group-hover:opacity-100">
+              <div className="nav-glass nav-glass-sheet w-64 rounded-2xl p-2">
+                {item.children.map((child) => (
+                  <Link
+                    key={child.key}
+                    href={child.page}
+                    className="block rounded-xl px-4 py-3 font-body text-sm font-medium whitespace-nowrap text-white/85 hover:bg-white/10 hover:text-white"
+                  >
+                    {t(child.key)}
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </div>
+        );
+      }
+      return "page" in item ? (
         <Link
           key={item.key}
           href={item.page}
@@ -74,8 +132,8 @@ export function SiteHeader() {
         >
           {t(item.key)}
         </a>
-      ),
-    );
+      );
+    });
   }
 
   return (
@@ -172,7 +230,7 @@ export function SiteHeader() {
               inlineNav.hide,
             )}
           >
-            {renderLinks(mobileLink, () => setOpen(false))}
+            {renderLinks(mobileLink, () => setOpen(false), true)}
             <div className="mt-2 px-1 pb-1">
               <ContactButton
                 source="mobile_menu"

@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
+import { ContactButton } from "@/components/contact/contact-dialog";
 import { OpenNewWindow } from "iconoir-react";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
@@ -70,9 +71,14 @@ export function HowItWorks() {
             action={
               <>
                 <div className="flex flex-wrap gap-3">
-                  <Button href="/individuals" variant="primary" size="md">
+                  <ContactButton
+                    source="individuals_card"
+                    direct
+                    variant="primary"
+                    size="md"
+                  >
                     {t("individuals.cta")}
-                  </Button>
+                  </ContactButton>
                   <TestEnglishButton
                     source="individuals_card"
                     variant="secondary"

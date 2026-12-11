@@ -3,6 +3,7 @@ import { Clock } from "iconoir-react";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { ContactButton } from "@/components/contact/contact-dialog";
+import { Link } from "@/i18n/navigation";
 
 // Cambridge's own page on the four qualifications.
 const CAMBRIDGE_QUALIFICATIONS_URL =
@@ -87,7 +88,7 @@ export function Courses() {
                 <span className="sr-only"> ({tNewTab("opensNewTab")})</span>
               </a>
             </p>
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
               <ContactButton
                 source="courses_certification"
                 direct
@@ -96,6 +97,12 @@ export function Courses() {
               >
                 {t("cta")}
               </ContactButton>
+              <Link
+                href="/courses/certification"
+                className="inline-flex min-h-11 items-center text-sm font-medium text-sky-ink underline underline-offset-4 hover:text-navy"
+              >
+                {t("learnMore")}
+              </Link>
             </div>
           </div>
 
@@ -131,7 +138,7 @@ export function Courses() {
               ))}
             </ul>
 
-            <div className="mt-6">
+            <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-2">
               <ContactButton
                 source="courses_professional"
                 direct
@@ -140,6 +147,12 @@ export function Courses() {
               >
                 {t("cta")}
               </ContactButton>
+              <Link
+                href="/courses/professional"
+                className="inline-flex min-h-11 items-center text-sm font-medium text-sky-ink underline underline-offset-4 hover:text-navy"
+              >
+                {t("learnMore")}
+              </Link>
             </div>
           </div>
         </div>

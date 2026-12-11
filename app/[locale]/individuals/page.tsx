@@ -43,7 +43,7 @@ export default async function IndividualsPage({
     <main id="main-content">
       <JsonLd
         data={breadcrumbData(locale, tNav("home"), {
-          name: tNav("individuals"),
+          name: tNav("courses"),
           path: "/individuals",
         })}
       />
