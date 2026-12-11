@@ -86,6 +86,58 @@
       "cta": "Find out more"
     }
   },
+  "courses": {
+    "title": "Choose your course",
+    "subtitle": "Two ways to learn with us. Pick the one that fits your goal.",
+    "certification": {
+      "label": "Certification course",
+      "title": "Cambridge English qualifications",
+      "body": "Work towards an internationally recognised Cambridge English certificate, one stage at a time.",
+      "duration": "6 months for the whole certification path",
+      "stagesLabel": "Four stages",
+      "stages": [
+        {
+          "code": "A2",
+          "name": "A2 Key (KET)",
+          "description": "Your first certificate. You handle simple, everyday English."
+        },
+        {
+          "code": "B1",
+          "name": "B1 Preliminary (PET)",
+          "description": "You manage most everyday situations at work, in study and when travelling."
+        },
+        {
+          "code": "B2",
+          "name": "B2 First (FCE)",
+          "description": "You speak with ease and use English well for work and study."
+        },
+        {
+          "code": "C1",
+          "name": "C1 Advanced (CAE)",
+          "description": "You use English flexibly and with confidence in demanding settings."
+        }
+      ],
+      "note": "We prepare you for the Cambridge English qualifications."
+    },
+    "professional": {
+      "label": "Professional English",
+      "title": "English for your work",
+      "body": "Practical English for the workplace. Choose how much you want to cover.",
+      "courses": [
+        {
+          "name": "Spoken Professional English",
+          "duration": "4 months",
+          "description": "Listening and speaking for the workplace."
+        },
+        {
+          "name": "Complete Professional English",
+          "duration": "6 months",
+          "description": "Everything: listening, speaking, reading and writing for professional life."
+        }
+      ]
+    },
+    "cta": "Get in touch"
+  },
   "teachers": {
     "title": "Meet your teachers",
     "subtitle": "Experienced Sri Lankan teachers who understand the local context and know exactly where Sinhala and Tamil speakers get stuck.",
