@@ -85,6 +85,9 @@ export function SiteFooter() {
             <a href={`/${locale}#how-it-works`} className={linkClasses}>
               {tNav("howItWorks")}
             </a>
+            <Link href="/individuals" className={linkClasses}>
+              {tNav("individuals")}
+            </Link>
             <Link href="/corporates" className={linkClasses}>
               {tNav("corporates")}
             </Link>
