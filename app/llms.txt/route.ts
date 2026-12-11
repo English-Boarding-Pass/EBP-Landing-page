@@ -18,6 +18,7 @@ export function GET() {
       const language = LANGUAGE_NAMES[locale] ?? locale;
       return [
         `- [Home, ${language}](${SITE_URL}/${locale}): what English Boarding Pass offers, how it works, teachers and common questions`,
+        `- [For individuals, ${language}](${SITE_URL}/${locale}/individuals): Cambridge English certification courses and Professional English for people learning on their own`,
         `- [For corporates, ${language}](${SITE_URL}/${locale}/corporates): tailored English courses for companies, with an enquiry form`,
         `- [The science, ${language}](${SITE_URL}/${locale}/science): the four skills of English, the CEFR scale and how lessons are built`,
       ].join("\n");

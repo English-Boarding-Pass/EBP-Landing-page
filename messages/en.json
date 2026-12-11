@@ -9,10 +9,15 @@
     "science": {
       "title": "The science behind English | English Boarding Pass",
       "description": "The four skills of English, how they are measured on the CEFR scale, and the order we build them in class."
+    },
+    "individuals": {
+      "title": "English courses for you | English Boarding Pass",
+      "description": "Cambridge English certification courses and Professional English for individuals in Sri Lanka, taught by experienced Sri Lankan teachers."
     }
   },
   "nav": {
     "howItWorks": "How it works",
+    "individuals": "For individuals",
     "corporates": "For corporates",
     "science": "The science",
     "teachers": "Teachers",
@@ -64,7 +69,8 @@
       "cta": "Get in touch",
       "testCta": "Test your English now",
       "opensNewTab": "opens in a new tab",
-      "testNote": "A free Cambridge English test. 25 questions, and you get your result on the spot. Send us your mark when you get in touch."
+      "testNote": "A free Cambridge English test. 25 questions, and you get your result on the spot. Send us your mark when you get in touch.",
+      "coursesCta": "See our courses"
     },
     "corporates": {
       "label": "For corporates",
@@ -622,5 +628,15 @@
     "title": "We can't find that page.",
     "body": "The link may be old or mistyped.",
     "cta": "Back to the home page"
+  },
+  "individuals": {
+    "eyebrow": "For individuals",
+    "title": "English courses built around your goal.",
+    "subtitle": "Work towards a Cambridge English certificate, or build the English you need for your job. Experienced Sri Lankan teachers guide you in the language you already think in.",
+    "cta": "Get in touch",
+    "start": {
+      "title": "Not sure where to start?",
+      "body": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you."
+    }
   }
 }

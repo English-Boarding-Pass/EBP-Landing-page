@@ -3,6 +3,7 @@ import { useTranslations } from "next-intl";
 import { Container } from "@/components/ui/container";
 import { SectionHeading } from "@/components/ui/section-heading";
 import { Button } from "@/components/ui/button";
+import { Link } from "@/i18n/navigation";
 import { OpenNewWindow } from "iconoir-react";
 import { TestEnglishButton } from "@/components/analytics/test-english-button";
 import { ContactButton } from "@/components/contact/contact-dialog";
@@ -92,6 +93,12 @@ export function HowItWorks() {
                 <p className="mt-3 max-w-md text-xs leading-relaxed text-slate">
                   {t("students.testNote")}
                 </p>
+                <Link
+                  href="/individuals"
+                  className="mt-4 inline-flex min-h-11 items-center text-sm font-medium text-sky-ink underline underline-offset-4 hover:text-navy"
+                >
+                  {t("students.coursesCta")}
+                </Link>
               </>
             }
           />

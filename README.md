@@ -22,11 +22,12 @@ npm run dev      # http://localhost:3000
 
 ## Pages
 
-| Route                  | What it is                                                                         |
-| ---------------------- | ---------------------------------------------------------------------------------- |
-| `/[locale]`            | Home: hero, how it works (students and corporates), teachers, FAQ                  |
-| `/[locale]/corporates` | Corporate landing page with its own enquiry form. QR codes and proposals link here |
-| `/[locale]/science`    | "The science behind English": the four skills, the CEFR scale, the progression     |
+| Route                   | What it is                                                                           |
+| ----------------------- | ------------------------------------------------------------------------------------ |
+| `/[locale]`             | Home: hero, how it works (students and corporates), teachers, FAQ                    |
+| `/[locale]/individuals` | Courses for students: Cambridge certification (four stages) and Professional English |
+| `/[locale]/corporates`  | Corporate landing page with its own enquiry form. QR codes and proposals link here   |
+| `/[locale]/science`     | "The science behind English": the four skills, the CEFR scale, the progression       |
 
 All copy lives in `messages/*.json`. Sections removed in the October 2026 content rework (pricing, course cards, placeholder testimonials) are saved in [docs/removed-copy/](docs/removed-copy/).
 

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { Hero } from "@/components/sections/hero";
 import { HowItWorks } from "@/components/sections/how-it-works";
-import { Courses } from "@/components/sections/courses";
 import { Teachers } from "@/components/sections/teachers";
 import { Faq } from "@/components/sections/faq";
 import { FinalCta } from "@/components/sections/final-cta";
@@ -63,7 +62,6 @@ export default async function HomePage({
       <JsonLd data={faq} />
       <Hero />
       <HowItWorks />
-      <Courses />
       <Teachers />
       <Faq />
       <FinalCta />
