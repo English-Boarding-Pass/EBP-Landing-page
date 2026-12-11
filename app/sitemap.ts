@@ -3,7 +3,14 @@ import { locales } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/site";
 
 // Every public page, as a path after the locale ("" is the home page).
-const pages = ["", "/individuals", "/corporates", "/science"];
+const pages = [
+  "",
+  "/individuals",
+  "/courses/certification",
+  "/courses/professional",
+  "/corporates",
+  "/science",
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return pages.flatMap((page) =>

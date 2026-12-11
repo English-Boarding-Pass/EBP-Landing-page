@@ -13,11 +13,21 @@
     "individuals": {
       "title": "English courses for you | English Boarding Pass",
       "description": "Cambridge English certification courses and Professional English for individuals in Sri Lanka, taught by experienced Sri Lankan teachers."
+    },
+    "certification": {
+      "title": "Cambridge English certification course | English Boarding Pass",
+      "description": "Prepare for A2 Key, B1 Preliminary, B2 First and C1 Advanced with experienced Sri Lankan teachers. Six months for the whole certification path."
+    },
+    "professional": {
+      "title": "Professional English course | English Boarding Pass",
+      "description": "Spoken Professional English in 4 months, or Complete Professional English in 6 months, with experienced Sri Lankan teachers."
     }
   },
   "nav": {
     "howItWorks": "How it works",
-    "individuals": "For individuals",
+    "courses": "Courses",
+    "certification": "Certification course",
+    "professional": "Professional English",
     "corporates": "For corporates",
     "science": "The science",
     "teachers": "Teachers",
@@ -143,7 +153,8 @@
         }
       ]
     },
-    "cta": "Get in touch"
+    "cta": "Get in touch",
+    "learnMore": "Find out more"
   },
   "teachers": {
     "title": "Meet your teachers",
@@ -660,5 +671,40 @@
         }
       ]
     }
+  },
+  "certificationPage": {
+    "eyebrow": "Certification course",
+    "title": "Work towards a Cambridge English certificate.",
+    "subtitle": "Four stages, one clear path, from A2 Key to C1 Advanced. We prepare you for each Cambridge English qualification.",
+    "cta": "Get in touch",
+    "stagesTitle": "The four stages",
+    "stagesBody": "Each stage is a Cambridge English qualification at a different CEFR level. You move up one stage at a time.",
+    "durationTitle": "How long it takes",
+    "durationBody": "6 months for the whole certification path.",
+    "skillsTitle": "What we build in class",
+    "skillsBody": "Cambridge English qualifications test all four skills of English. We build every one of them with you.",
+    "startTitle": "Not sure which stage to start with?",
+    "startBody": "Take the free Cambridge English test and send us your mark. We will tell you where to begin."
+  },
+  "professionalPage": {
+    "eyebrow": "Professional English",
+    "title": "English you can use at work.",
+    "subtitle": "Practical English for the workplace. Choose spoken only, or the complete course.",
+    "cta": "Get in touch",
+    "coursesTitle": "Two courses",
+    "skillsLabel": "Skills covered",
+    "chooseLabel": "Choose this if",
+    "courses": [
+      {
+        "skills": [0, 3],
+        "choose": "you mainly need to understand and speak English at work."
+      },
+      {
+        "skills": [0, 1, 2, 3],
+        "choose": "you also need to read and write English at work."
+      }
+    ],
+    "startTitle": "Not sure which course fits?",
+    "startBody": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you."
   }
 }
