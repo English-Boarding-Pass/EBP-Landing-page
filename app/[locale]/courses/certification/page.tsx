@@ -84,6 +84,24 @@ export default async function CertificationPage({
         </ContactButton>
       </PageHero>
 
+      <section className="bg-paper pt-14 sm:pt-20">
+        <Container>
+          <div className="max-w-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
+              {t("about.title")}
+            </h2>
+            {(t.raw("about.paragraphs") as string[]).map((paragraph) => (
+              <p
+                key={paragraph}
+                className="mt-4 text-base leading-relaxed text-slate"
+              >
+                {paragraph}
+              </p>
+            ))}
+          </div>
+        </Container>
+      </section>
+
       <section className="bg-paper py-14 sm:py-20">
         <Container>
           <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">

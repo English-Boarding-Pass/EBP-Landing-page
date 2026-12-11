@@ -684,7 +684,15 @@
     "skillsTitle": "What we build in class",
     "skillsBody": "Cambridge English qualifications test all four skills of English. We build every one of them with you.",
     "startTitle": "Not sure which stage to start with?",
-    "startBody": "Take the free Cambridge English test and send us your mark. We will tell you where to begin."
+    "startBody": "Take the free Cambridge English test and send us your mark. We will tell you where to begin.",
+    "about": {
+      "title": "What is Cambridge English certification?",
+      "paragraphs": [
+        "Cambridge English Qualifications are well known English exams from Cambridge University Press & Assessment, part of the University of Cambridge. Passing one gives you a certificate that universities and employers around the world know and trust.",
+        "Each qualification matches one level of the CEFR scale and tests all four skills: listening, reading, writing and speaking. You start at the stage that fits your English today and move up one stage at a time.",
+        "Our teachers prepare you for each stage in class, so you know what to expect and feel ready for the exam."
+      ]
+    }
   },
   "professionalPage": {
     "eyebrow": "Professional English",
@@ -706,12 +714,14 @@
     ],
     "startTitle": "Not sure which course fits?",
     "startBody": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you.",
-    "compare": {
-      "title": "Spoken or Complete, side by side",
-      "course": "Course",
-      "duration": "Duration",
-      "included": "Included",
-      "notIncluded": "Not included"
+    "about": {
+      "title": "What is Professional English?",
+      "paragraphs": [
+        "Professional English is a practical English course for working people. It helps you use English with confidence in everyday work situations.",
+        "You can choose Spoken Professional English (4 months), which builds listening and speaking, or Complete Professional English (6 months), which adds reading and writing."
+      ],
+      "whoTitle": "Who is it for?",
+      "who": "It suits anyone who wants better English for their job: people starting a new job, people who deal with customers or colleagues in English, and anyone whose English is holding them back at work."
     }
   },
   "courseExtras": {

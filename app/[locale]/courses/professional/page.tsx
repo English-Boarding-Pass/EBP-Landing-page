@@ -12,7 +12,7 @@ import { TestEnglishButton } from "@/components/analytics/test-english-button";
 
 type Course = { name: string; duration: string; description: string };
 type Detail = { skills: number[]; choose: string };
-type Skill = { name: string; description: string };
+type Skill = { name: string };
 
 export async function generateMetadata({
   params,
@@ -69,6 +69,30 @@ export default async function ProfessionalPage({
         </ContactButton>
       </PageHero>
 
+      <section className="bg-paper pt-14 sm:pt-20">
+        <Container>
+          <div className="max-w-3xl">
+            <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
+              {t("about.title")}
+            </h2>
+            {(t.raw("about.paragraphs") as string[]).map((paragraph) => (
+              <p
+                key={paragraph}
+                className="mt-4 text-base leading-relaxed text-slate"
+              >
+                {paragraph}
+              </p>
+            ))}
+            <h3 className="mt-8 font-display text-xl font-bold text-navy">
+              {t("about.whoTitle")}
+            </h3>
+            <p className="mt-3 text-base leading-relaxed text-slate">
+              {t("about.who")}
+            </p>
+          </div>
+        </Container>
+      </section>
+
       <section className="bg-paper py-14 sm:py-20">
         <Container>
           <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
@@ -123,79 +147,6 @@ export default async function ProfessionalPage({
                 </div>
               </article>
             ))}
-          </div>
-        </Container>
-      </section>
-
-      <section className="bg-ivory py-14 sm:py-20">
-        <Container>
-          <h2 className="font-display text-2xl font-extrabold text-navy sm:text-3xl">
-            {t("compare.title")}
-          </h2>
-          <div className="mt-8 overflow-x-auto rounded-card border border-navy/10 bg-paper">
-            <table className="w-full min-w-[32rem] text-left text-sm">
-              <thead>
-                <tr className="border-b border-navy/10 text-xs tracking-wide text-slate uppercase">
-                  <th scope="col" className="px-5 py-3 font-medium">
-                    {t("compare.course")}
-                  </th>
-                  {courses.map((course) => (
-                    <th
-                      key={course.name}
-                      scope="col"
-                      className="px-5 py-3 font-medium"
-                    >
-                      {course.name}
-                    </th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                <tr className="border-b border-navy/10">
-                  <th scope="row" className="px-5 py-3 font-medium text-navy">
-                    {t("compare.duration")}
-                  </th>
-                  {courses.map((course) => (
-                    <td
-                      key={course.name}
-                      className="px-5 py-3 font-semibold text-navy"
-                    >
-                      {course.duration}
-                    </td>
-                  ))}
-                </tr>
-                {skills.map((skill, index) => (
-                  <tr
-                    key={skill.name}
-                    className="border-b border-navy/10 last:border-0"
-                  >
-                    <th scope="row" className="px-5 py-3 font-medium text-navy">
-                      {skill.name}
-                    </th>
-                    {details.map((detail, i) => {
-                      const included = detail.skills.includes(index);
-                      return (
-                        <td
-                          key={courses[i].name}
-                          className={
-                            included
-                              ? "px-5 py-3 text-navy"
-                              : "px-5 py-3 text-slate/60"
-                          }
-                        >
-                          <span aria-hidden>{included ? "✓" : "×"}</span>
-                          <span className="sr-only">
-                            {included
-                              ? t("compare.included")
-                              : t("compare.notIncluded")}
-                          </span>
-                        </td>
-                      );
-                    })}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
           </div>
         </Container>
       </section>
