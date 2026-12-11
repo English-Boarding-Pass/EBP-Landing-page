@@ -18,6 +18,7 @@ export function GET() {
       const language = LANGUAGE_NAMES[locale] ?? locale;
       return [
         `- [Home, ${language}](${SITE_URL}/${locale}): what English Boarding Pass offers, how it works, teachers and common questions`,
+        `- [For individuals, ${language}](${SITE_URL}/${locale}/individuals): Cambridge English certification courses and Professional English for people learning on their own`,
         `- [For corporates, ${language}](${SITE_URL}/${locale}/corporates): tailored English courses for companies, with an enquiry form`,
         `- [The science, ${language}](${SITE_URL}/${locale}/science): the four skills of English, the CEFR scale and how lessons are built`,
       ].join("\n");
@@ -26,7 +27,7 @@ export function GET() {
 
   const body = `# English Boarding Pass
 
-> English that takes you places. English Boarding Pass teaches English in Sri Lanka, with experienced Sri Lankan teachers who explain in Sinhala or Tamil. It serves individual students and builds tailored English courses for companies.
+> English that takes you places. English Boarding Pass teaches English in Sri Lanka, with experienced Sri Lankan teachers who explain in Sinhala or Tamil. It serves individuals and builds tailored English courses for companies.
 
 ## Key facts
 
@@ -34,7 +35,7 @@ export function GET() {
 - Languages of the site and of teaching support: English, Sinhala, Tamil
 - Audiences: individual learners, and companies that want English training for their teams
 - Classes can be arranged online or in person
-- Fees are agreed directly with each student or company
+- Fees are agreed directly with each individual or company
 - Learners can try a free Cambridge English test of 25 questions and send their mark when they get in touch
 - Contact: ${CONTACT_EMAIL}
 

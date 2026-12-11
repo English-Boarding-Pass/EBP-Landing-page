@@ -24,7 +24,7 @@ export function ScienceCefr() {
   const tTable = useTranslations("science.cefr.table");
   const columns = tTable.raw("columns") as string[];
   const rows = tTable.raw("rows") as string[][];
-  const tNewTab = useTranslations("howItWorks.students");
+  const tNewTab = useTranslations("howItWorks.individuals");
 
   return (
     <section className="bg-paper py-14 sm:py-24">

@@ -1,5 +1,4 @@
 import { useTranslations } from "next-intl";
-import { NavArrowRight } from "iconoir-react";
 import { Container } from "@/components/ui/container";
 import { Button } from "@/components/ui/button";
 import { ContactButton } from "@/components/contact/contact-dialog";
@@ -40,13 +39,20 @@ export function Hero() {
               {t("cta")}
             </ContactButton>
             <Button
+              href="/individuals"
+              variant="outline-inverted"
+              size="lg"
+              className="w-full min-[480px]:w-auto"
+            >
+              {t("ctaIndividuals")}
+            </Button>
+            <Button
               href="/corporates"
               variant="outline-inverted"
               size="lg"
               className="w-full min-[480px]:w-auto"
             >
               {t("ctaSecondary")}
-              <NavArrowRight className="size-4" aria-hidden />
             </Button>
           </div>
         </div>

@@ -12,6 +12,7 @@ import { Link } from "@/i18n/navigation";
 // `page` items are their own routes; `section` items are anchors on the home page.
 const navItems = [
   { key: "howItWorks", section: "how-it-works" },
+  { key: "individuals", page: "/individuals" },
   { key: "corporates", page: "/corporates" },
   { key: "science", page: "/science" },
   { key: "teachers", section: "teachers" },
@@ -35,11 +36,15 @@ export function SiteHeader() {
     };
   }, [open]);
 
-  // Tamil labels run wide, so Tamil keeps the hamburger until 2xl. Written out
+  // Tamil labels run wide, so Tamil keeps the hamburger until 1700px. Written out
   // in full so Tailwind can see every class.
   const inlineNav =
     locale === "ta"
-      ? { show: "2xl:flex", block: "2xl:block", hide: "2xl:hidden" }
+      ? {
+          show: "min-[1700px]:flex",
+          block: "min-[1700px]:block",
+          hide: "min-[1700px]:hidden",
+        }
       : { show: "xl:flex", block: "xl:block", hide: "xl:hidden" };
 
   const desktopLink =
@@ -88,7 +93,7 @@ export function SiteHeader() {
       <div
         className={clsx(
           "mx-auto max-w-[82rem] px-2 pt-3 sm:px-4",
-          locale === "ta" && "2xl:max-w-[96rem]",
+          locale === "ta" && "min-[1700px]:max-w-[100rem]",
         )}
       >
         <div
@@ -101,7 +106,7 @@ export function SiteHeader() {
               // The pill reaches further out, but its content keeps its old
               // width and stays centred, so the logo and button don't move.
               "mx-auto flex min-h-16 w-full max-w-[77.5rem] items-center justify-between gap-4 py-2.5 pr-2 pl-5 sm:min-h-20 sm:py-3 sm:pr-3 sm:pl-9",
-              locale === "ta" && "2xl:max-w-[85.5rem]",
+              locale === "ta" && "min-[1700px]:max-w-[92rem]",
             )}
           >
             {/* The wordmark is the link's name; screen readers also hear where it goes. */}

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "English Boarding Pass",
-    "description": "Spoken English classes in Sri Lanka with experienced Sri Lankan teachers who explain in Sinhala or Tamil. For students, and tailored courses for companies.",
+    "description": "Spoken English classes in Sri Lanka with experienced Sri Lankan teachers who explain in Sinhala or Tamil. For individuals, and tailored courses for companies.",
     "corporates": {
       "title": "English for your team | English Boarding Pass",
       "description": "Tailored English courses for companies in Sri Lanka, built around your team's job roles, with evaluations before and after."
@@ -9,10 +9,15 @@
     "science": {
       "title": "The science behind English | English Boarding Pass",
       "description": "The four skills of English, how they are measured on the CEFR scale, and the order we build them in class."
+    },
+    "individuals": {
+      "title": "English courses for you | English Boarding Pass",
+      "description": "Cambridge English certification courses and Professional English for individuals in Sri Lanka, taught by experienced Sri Lankan teachers."
     }
   },
   "nav": {
     "howItWorks": "How it works",
+    "individuals": "For individuals",
     "corporates": "For corporates",
     "science": "The science",
     "teachers": "Teachers",
@@ -27,7 +32,7 @@
   "hero": {
     "title": "English that takes you places.",
     "subtitle": "Want to use English with confidence? Learn with experienced Sri Lankan teachers, taught in the language you already think in.",
-    "audience": "We teach individual students and build tailored courses for companies.",
+    "audience": "We teach individuals and build tailored courses for companies.",
     "cta": "Get in touch",
     "ctaSecondary": "For corporates",
     "skills": ["Listening", "Reading", "Writing", "Speaking"],
@@ -43,13 +48,14 @@
       },
       "destination": "DESTINATION",
       "destinationValue": "THINKING IN ENGLISH"
-    }
+    },
+    "ctaIndividuals": "For individuals"
   },
   "howItWorks": {
     "title": "How it works",
     "subtitle": "Two ways to learn with us.",
-    "students": {
-      "label": "For students",
+    "individuals": {
+      "label": "For individuals",
       "title": "Your class, your voice",
       "points": [
         {
@@ -61,7 +67,7 @@
           "description": "Less teaching, more using the language. Most of the class time is yours."
         }
       ],
-      "cta": "Get in touch",
+      "cta": "Find out more",
       "testCta": "Test your English now",
       "opensNewTab": "opens in a new tab",
       "testNote": "A free Cambridge English test. 25 questions, and you get your result on the spot. Send us your mark when you get in touch."
@@ -85,6 +91,59 @@
       ],
       "cta": "Find out more"
     }
+  },
+  "courses": {
+    "title": "Choose your course",
+    "subtitle": "Two ways to learn with us. Pick the one that fits your goal.",
+    "certification": {
+      "label": "Certification course",
+      "title": "Cambridge English qualifications",
+      "body": "Work towards an internationally recognised Cambridge English certificate, one stage at a time.",
+      "duration": "6 months for the whole certification path",
+      "stagesLabel": "Four stages",
+      "stages": [
+        {
+          "code": "A2",
+          "name": "A2 Key (KET)",
+          "description": "Your first certificate. You handle simple, everyday English."
+        },
+        {
+          "code": "B1",
+          "name": "B1 Preliminary (PET)",
+          "description": "You manage most everyday situations at work, in study and when travelling."
+        },
+        {
+          "code": "B2",
+          "name": "B2 First (FCE)",
+          "description": "You speak with ease and use English well for work and study."
+        },
+        {
+          "code": "C1",
+          "name": "C1 Advanced (CAE)",
+          "description": "You use English flexibly and with confidence in demanding settings."
+        }
+      ],
+      "note": "We prepare you for the Cambridge English qualifications.",
+      "moreInfo": "For more information"
+    },
+    "professional": {
+      "label": "Professional English",
+      "title": "English for your work",
+      "body": "Practical English for the workplace. Choose how much you want to cover.",
+      "courses": [
+        {
+          "name": "Spoken Professional English",
+          "duration": "4 months",
+          "description": "Listening and speaking for the workplace."
+        },
+        {
+          "name": "Complete Professional English",
+          "duration": "6 months",
+          "description": "Everything: listening, speaking, reading and writing for professional life."
+        }
+      ]
+    },
+    "cta": "Get in touch"
   },
   "teachers": {
     "title": "Meet your teachers",
@@ -202,7 +261,7 @@
     "cta": "Get in touch"
   },
   "footer": {
-    "description": "English classes for Sri Lankan students and companies, taught by experienced Sri Lankan teachers.",
+    "description": "English classes for Sri Lankan individuals and companies, taught by experienced Sri Lankan teachers.",
     "columns": {
       "explore": {
         "title": "Explore"
@@ -570,5 +629,36 @@
     "title": "We can't find that page.",
     "body": "The link may be old or mistyped.",
     "cta": "Back to the home page"
+  },
+  "individuals": {
+    "eyebrow": "For individuals",
+    "title": "English courses built around your goal.",
+    "subtitle": "Work towards a Cambridge English certificate, or build the English you need for your job. Experienced Sri Lankan teachers guide you in the language you already think in.",
+    "cta": "Get in touch",
+    "start": {
+      "title": "Not sure where to start?",
+      "body": "Take the free Cambridge English test and send us your mark. We will suggest the right course for you."
+    },
+    "what": {
+      "title": "What you get",
+      "items": [
+        {
+          "title": "Weekly classes with experienced teachers",
+          "description": "You meet your teacher every week and build your English step by step."
+        },
+        {
+          "title": "Taught in the language you think in",
+          "description": "Your teacher explains in Sinhala or Tamil whenever you need it, so you can start from where you are right now."
+        },
+        {
+          "title": "Online or in person",
+          "description": "Classes can be arranged online or in person, based on what you need."
+        },
+        {
+          "title": "A certificate at the end",
+          "description": "Complete your classes and show how your English has grown to earn your certificate."
+        }
+      ]
+    }
   }
 }
