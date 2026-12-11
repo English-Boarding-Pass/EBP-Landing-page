@@ -99,10 +99,7 @@ export function SiteHeader() {
               </button>
               {coursesOpen ? (
                 <div id="mobile-courses" className="flex flex-col gap-1">
-                  {[
-                    { key: "allCourses", page: item.page },
-                    ...item.children,
-                  ].map((child) => (
+                  {item.children.map((child) => (
                     <Link
                       key={child.key}
                       href={child.page}
