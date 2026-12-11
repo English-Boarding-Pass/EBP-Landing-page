@@ -30,6 +30,8 @@ export function SiteHeader() {
   const t = useTranslations("nav");
   const locale = useLocale();
   const [open, setOpen] = useState(false);
+  // On phones the two courses stay folded under "Courses" until it is tapped.
+  const [coursesOpen, setCoursesOpen] = useState(false);
 
   // Lock page scroll while the mobile menu is open. scrollbar-gutter: stable
   // (global CSS) keeps the page from shifting when the scrollbar goes.
@@ -69,26 +71,49 @@ export function SiteHeader() {
         const parent = (
           <Link href={item.page} onClick={onClick} className={className}>
             {t(item.key)}
-            {mobile ? null : (
-              <NavArrowDown className="ml-1 size-3.5" aria-hidden />
-            )}
+            <NavArrowDown className="ml-1 size-3.5" aria-hidden />
           </Link>
         );
-        // Phones: the two courses sit under "Courses" in the open menu.
+        // Phones: "Courses" is a button that unfolds the two courses.
         if (mobile) {
           return (
             <div key={item.key} className="flex flex-col gap-1">
-              {parent}
-              {item.children.map((child) => (
-                <Link
-                  key={child.key}
-                  href={child.page}
-                  onClick={onClick}
-                  className={clsx(className, "ml-4 text-white/70")}
-                >
-                  {t(child.key)}
-                </Link>
-              ))}
+              <button
+                type="button"
+                aria-expanded={coursesOpen}
+                aria-controls="mobile-courses"
+                onClick={() => setCoursesOpen((v) => !v)}
+                className={clsx(
+                  className,
+                  "flex w-full items-center justify-between text-left",
+                )}
+              >
+                {t(item.key)}
+                <NavArrowDown
+                  className={clsx(
+                    "size-4 transition-transform",
+                    coursesOpen && "rotate-180",
+                  )}
+                  aria-hidden
+                />
+              </button>
+              {coursesOpen ? (
+                <div id="mobile-courses" className="flex flex-col gap-1">
+                  {[
+                    { key: "allCourses", page: item.page },
+                    ...item.children,
+                  ].map((child) => (
+                    <Link
+                      key={child.key}
+                      href={child.page}
+                      onClick={onClick}
+                      className={clsx(className, "ml-4 text-white/70")}
+                    >
+                      {t(child.key)}
+                    </Link>
+                  ))}
+                </div>
+              ) : null}
             </div>
           );
         }
@@ -206,7 +231,10 @@ export function SiteHeader() {
                 aria-label={open ? "Close menu" : "Open menu"}
                 aria-expanded={open}
                 aria-controls="mobile-nav"
-                onClick={() => setOpen((v) => !v)}
+                onClick={() => {
+                  setOpen((v) => !v);
+                  setCoursesOpen(false);
+                }}
               >
                 {open ? (
                   <Xmark className="size-6" aria-hidden />
@@ -230,7 +258,14 @@ export function SiteHeader() {
               inlineNav.hide,
             )}
           >
-            {renderLinks(mobileLink, () => setOpen(false), true)}
+            {renderLinks(
+              mobileLink,
+              () => {
+                setOpen(false);
+                setCoursesOpen(false);
+              },
+              true,
+            )}
             <div className="mt-2 px-1 pb-1">
               <ContactButton
                 source="mobile_menu"
